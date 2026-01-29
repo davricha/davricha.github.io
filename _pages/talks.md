@@ -20,21 +20,22 @@ __Invited talks__<br/>
 
 
 __Contributed talks & seminars__<br/>
+- Seminar FAST — “How rigidity percolation and bending stiffness shape particle network elasticity”, Paris, France, 2025
 - Capriccio webinar - “Bridging necking and shear-banding mediated tensile failure in glasses”, Erlangen-Nürnberg, Germany, 2024
 - Seminar Leibniz-Institut für Polymerforschung - "Connecting microscopic and mesoscopic mechanics in model structural glasses", Dresden, Germany, 2024
 - GDR IDE Webinar - "Elastic heterogeneities in colloidal gels", France, 2024
 - Network Dynamics - "Measuring elastic heterogeneities in colloidal gels", Les Houches, France, 2024
-- Seminar Laboratoire NAVIER - "Measuring mechanical disorder in amorphous solids: from glasses to gels", Paris, France, 2023
+- Seminar NAVIER - "Measuring mechanical disorder in amorphous solids: from glasses to gels", Paris, France, 2023
 - STATPHYS28 — “Bridging necking and shear-banding mediated tensile failure in glasses”, Tokyo, Japan, 2023
 - Workshop Defects in disordered systems, discussant “Two-level systems in structural glasses”, Pennsylvania, USA, 2022
 - Winter School on Driven Amorphous Materials, “Bridging necking and shear-banding mediated tensile failure in glasses”, Rehovot, Israel, 2022
 - Seminar Soft Matter — “Comparison of computational methodologies for predicting plastic activity in amorphous materials”,Amsterdam, Netherlands, 2021
-- Seminar PMMH CNRS — “Using soft excitations to predict and understand plastic flow in disordered solids”, Paris, France, 2021
+- Seminar PMMH — “Using soft excitations to predict and understand plastic flow in disordered solids”, Paris, France, 2021
 - Simons Webinar « Cracking the Glass problem » — "Anisotropic structural indicators", 2020
 - Seminar TimeMan — “Comparison of computational methodologies for predicting plastic activity in amorphous materials ”, Lille, France, 2020
-- Seminar ICMN CNRS — “From probing the crystallization kinetics of liquids to predicting failure in amorphous materials ”, Orléans, France, 2019
+- Seminar ICMN — “From probing the crystallization kinetics of liquids to predicting failure in amorphous materials ”, Orléans, France, 2019
 - DPG spring meeting — “Nucleation work in the crystallization of hard spheres”, Berlin, Germany, 2018
-- Seminar Theoretical Physics Amsterdam (ITFA) — “Nucleation work in the crystallization of hard spheres”, Amsterdam, Netherlands, 2018
+- Seminar Theoretical Physics Amsterdam — “Nucleation work in the crystallization of hard spheres”, Amsterdam, Netherlands, 2018
 - NECD18 — “Understanding the crystallization kinetics and nucleation work for sheared liquids”, Potsdam, Germany, 2018
 - DPG spring meeting — “From criticality to gelation in sticky spheres”, Dresden, Germany, 2017
 - Seminar Panagiotopoulos's group — "Crystallization of hard spheres in the quiescent regime and under shear flow”, Princeton, USA, 2017
