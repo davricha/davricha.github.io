@@ -11,6 +11,12 @@ author_profile: true
 <br/>
 <br/>
 
+__[26] Large dilatational hyperelasticity of glasses en route to cavitation failure__<br/>
+P. Kaur, N. Ottolenghi, E. Lerner, **D. Richard**, and E. Bouchbinder, arXiv:2603.12964, 2026
+
+__[25] When percolation triggers fatigue: Mechanical properties__<br/>
+**D. Richard**, News & Views in Nature Physics, 2026
+
 __[24] How rigidity percolation and bending stiffness shape colloidal gel elasticity__<br/>
 **D. Richard** and M. Bouzid, arXiv:2504.19568, 2025
 
