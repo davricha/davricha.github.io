@@ -14,4 +14,4 @@ I am a CNRS researcher (Chargé de Recherche) working at the interface between p
 <img src="/images/overview-min.png" width="994" height="271">
 <br/>
 
-<video src="/images/SI_side_by_side.mp4" autoplay loop muted playsinline width="100%"></video>
+<img src="/images/SI_side_by_side.gif" width="994">
