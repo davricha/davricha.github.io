@@ -11,6 +11,11 @@ author_profile: true
 <br/>
 <br/>
 
+Jules Tampier, Philippe Bourrianne, Anke Lindner,
+
+__[27] Shape and friction govern clogging through local rigidity__<br/>
+J. Tampier, P. Bourrianne, A. Lindner, **D. Richard**, arXiv:2611.36606, 2026
+
 __[26] Large dilatational hyperelasticity of glasses en route to cavitation failure__<br/>
 P. Kaur, N. Ottolenghi, E. Lerner, **D. Richard**, and E. Bouchbinder, arXiv:2603.12964, 2026
 
