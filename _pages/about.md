@@ -14,3 +14,4 @@ I am a CNRS researcher (Chargé de Recherche) working at the interface between p
 <img src="/images/overview-min.png" width="994" height="271">
 <br/>
 
+![Simulation vs experiment](/images/SI_side_by_side.gif)
