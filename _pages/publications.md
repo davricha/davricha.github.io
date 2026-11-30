@@ -11,8 +11,6 @@ author_profile: true
 <br/>
 <br/>
 
-Jules Tampier, Philippe Bourrianne, Anke Lindner,
-
 __[27] Shape and friction govern clogging through local rigidity__<br/>
 J. Tampier, P. Bourrianne, A. Lindner, **D. Richard**, arXiv:2611.36606, 2026
 
